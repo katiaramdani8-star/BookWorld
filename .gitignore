@@ -1,0 +1,39 @@
+
+# ==========================================
+# PROJET BOOKWORLD
+# FICHIERS A EXCLURE DE GITHUB
+# ==========================================
+
+# Données sources contenant des données personnelles
+data/sales_raw.csv
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels Python
+venv/
+.venv/
+
+# Fichiers temporaires Jupyter
+.ipynb_checkpoints/
+
+# Archives et sauvegardes
+*.zip
+*_backup.py
+BookWorld_sauvegardes/
+
+# Fichiers temporaires SQLite
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Fichiers temporaires du système
+.DS_Store
+Thumbs.db
